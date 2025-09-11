@@ -37,6 +37,12 @@
   .container {
     max-width: 1024px;
   }
+
+  section {
+    margin-top: 80px;
+    margin-bottom: 80px;
+  }
+
   /* header */
   .header__container {
     flex-direction: column;
@@ -131,5 +137,10 @@
   .aboutMe__content__container {
     border-radius: 2rem;
 
+  }
+
+  /** FOOTER **/
+  footer {
+    padding: 0;
   }
 }
